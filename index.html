@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Laboratório | Análises Clínicas e Consultas em Barra do Corda - MA</title>
+    <meta name="description" content="Laboratório de Análises Clínicas e Consulta Médica em Barra do Corda - MA. Excelência em cada análise, confiança em cada resultado. Agende via WhatsApp.">
+    <meta name="keywords" content="laboratório barra do corda, exames de sangue barra do corda, exames laboratoriais, consultas médicas, pré-natal, check-up, premium laboratório">
+    <meta name="author" content="Premium Laboratório">
+    
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Premium Laboratório">
+    <meta property="og:description" content="Confiança em cada resultado em Barra do Corda - MA. Agende seus exames com conforto e agilidade.">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Google Fonts & Tailwind CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Customization -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0B1B3D',     /* Azul Marinho Profundo */
+                            dark: '#0A2540',     /* Azul Escuro Institucional */
+                            primary: '#0052CC',  /* Azul Royal Vibrante */
+                            secondary: '#0066FF',/* Azul Médio */
+                            light: '#EBF3FF',    /* Azul Claro de Fundo */
+                            accent: '#00C6FF',   /* Azul Ciano Highlights */
+                            emerald: '#25D366'   /* Cor do WhatsApp */
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.9);
+        }
+        .pulse-subtle {
+            animation: pulse-animation 2s infinite;
+        }
+        @keyframes pulse-animation {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .pulse-dot {
+            animation: pulse-green 1.5s infinite;
+        }
+        @keyframes pulse-green {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(1.2); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        .faq-answer {
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased overflow-x-hidden pb-20 md:pb-0">
+
+    <!-- TOP BAR DE STATUS E LOCALIZAÇÃO -->
+    <div class="bg-brand-navy text-white text-xs sm:text-sm py-2.5 px-4 border-b border-brand-dark/50">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-4 flex-wrap justify-center sm:justify-start">
+                <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-brand-accent"></i> Premium Laboratório </span>
+                <span class="hidden md:inline text-slate-400">|</span>
+                <span class="hidden md:flex items-center gap-1.5"><i class="fa-regular fa-clock text-brand-accent"></i> Coletas a partir das 06:30</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <!-- Status WhatsApp Ativo -->
+                <span class="inline-flex items-center gap-1.5 bg-emerald-500/20 text-emerald-300 px-2.5 py-0.5 rounded-full text-xs font-semibold border border-emerald-500/30">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 pulse-dot"></span>
+                    Atendimento Online Agora
+                </span>
+                <a href="tel:99984087704" class="hover:text-brand-accent transition-colors hidden sm:flex items-center gap-1 font-semibold"><i class="fa-solid fa-phone text-xs"></i> (99) 98408-7704</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER / NAVEGAÇÃO -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+            <!-- Logo Atualizada (Maior e com arquivo logo premium2.png) -->
+            <a href="#" class="flex items-center group">
+                <img src="logo premium 3.png" alt="Laboratório Clínico Premium" class="h-24 md:h-30 w-auto object-contain hover:scale-200 transition-transform duration-300">
+            </a>
+
+            <!-- Menu de Links (Desktop) -->
+            <nav class="hidden lg:flex items-center space-x-7 font-medium text-slate-700 text-sm">
+                <a href="#sobre" class="hover:text-brand-primary transition-colors">Sobre</a>
+                <a href="#diferenciais" class="hover:text-brand-primary transition-colors">Diferenciais</a>
+                <a href="#servicos" class="hover:text-brand-primary transition-colors">Exames & Serviços</a>
+                <a href="#depoimentos" class="hover:text-brand-primary transition-colors">Avaliações</a>
+                <a href="#faq" class="hover:text-brand-primary transition-colors">Dúvidas</a> 
+                <a href="#unidades" class="hover:text-brand-primary transition-colors">Unidades</a>
+            </nav>
+
+            <!-- Botão de Ação Rápida no Header -->
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20enviar%20uma%20foto%20da%20minha%20requisi%C3%A7%C3%A3o%20m%C3%A9dica%20para%20fa%C3%A7a%20seu%20or%C3%A7amento." 
+                   target="_blank" rel="noopener noreferrer" 
+                   class="hidden sm:inline-flex items-center justify-center gap-2 bg-brand-emerald hover:bg-emerald-600 text-white px-5 py-2.5 rounded-full font-bold text-sm transition-all shadow-md hover:shadow-lg">
+                   <i class="fa-brands fa-whatsapp text-lg"></i>
+                   Faça Seu Orçamento
+                </a>
+                
+                <!-- Botão Menu Mobile -->
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-800 text-2xl p-2 focus:outline-none" aria-label="Abrir Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Desdobrável -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#sobre" class="mobile-link block py-2 text-slate-700 font-medium hover:text-brand-primary">Sobre</a>
+            <a href="#diferenciais" class="mobile-link block py-2 text-slate-700 font-medium hover:text-brand-primary">Diferenciais</a>
+            <a href="#servicos" class="mobile-link block py-2 text-slate-700 font-medium hover:text-brand-primary">Exames & Serviços</a>
+            <a href="#depoimentos" class="mobile-link block py-2 text-slate-700 font-medium hover:text-brand-primary">Avaliações</a>
+            <a href="#faq" class="mobile-link block py-2 text-slate-700 font-medium hover:text-brand-primary">Dúvidas</a>
+            <a href="#unidades" class="mobile-link block py-2 text-slate-700 font-medium hover:text-brand-primary">Unidades</a>
+            <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20exame." 
+               target="_blank" rel="noopener noreferrer" 
+               class="flex items-center justify-center gap-2 bg-brand-emerald text-white py-3 rounded-xl font-bold w-full shadow-sm">
+               <i class="fa-brands fa-whatsapp text-xl"></i> Falar no WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-gradient-to-b from-brand-navy via-brand-dark to-slate-900 text-white overflow-hidden pt-10 pb-16 md:pt-16 md:pb-28">
+        <!-- Elementos Gráficos de Fundo -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-primary/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-brand-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Lado Esquerdo: Headline Mantida + Subtítulo CRO + Badges de Valor -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    
+                    <!-- Prova Social do Google -->
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium">
+                        <div class="flex text-amber-400 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="font-bold text-white">4,9</span>
+                        <span class="text-slate-300">|  Perfil Google </span>
+                    </div>
+
+                    <!-- Headline H1 Mantida Conforme Solicitação -->
+                    <h1 class="text-2xl sm:text-4xl md:text-5xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                        Excelência em cada análise. <br class="hidden sm:inline">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-200 via-brand-accent to-white">
+                            Confiança em cada resultado.
+                        </span>
+                    </h1>
+
+                    <!-- Subtítulo Focado na Resolução de Dores Locais -->
+                    <p class="text-slate-300 text-base sm:text-lg font-normal max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Exames de sangue, diagnósticos completos e consultas médicas em Barra do Corda. Excelência, agilidade, atendimento humanizado e laudo direto no seu WhatsApp.
+                    </p>
+
+                    <!-- 4 Pilares da Proposta de Valor (USP Badges) -->
+                    <div class="grid grid-cols-2 sm:grid-cols-2 gap-3 pt-2 text-xs sm:text-sm text-slate-100 font-semibold max-w-xl mx-auto lg:mx-0">
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/15 p-2.5 rounded-xl flex items-center gap-2.5">
+                            <span class="text-base">⚡</span> Agilidade No Seu Orçamento
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/15 p-2.5 rounded-xl flex items-center gap-2.5">
+                            <span class="text-base">🏠</span> Coleta Domiciliar Disponível
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/15 p-2.5 rounded-xl flex items-center gap-2.5">
+                            <span class="text-base">🧸</span> Coleta Infantil Especializada
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/15 p-2.5 rounded-xl flex items-center gap-2.5">
+                            <span class="text-base">🌅</span> Atendimento humanizado
+                        </div>
+                    </div>
+
+                    <!-- CTAs Principais de Conversão com Mensagens Pré-formatadas -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
+                        <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20meu%20exame." 
+                           target="_blank" rel="noopener noreferrer" 
+                           class="w-full sm:w-auto bg-brand-emerald hover:bg-emerald-600 text-white font-extrabold px-7 py-4 rounded-2xl shadow-lg hover:shadow-emerald-500/20 transition-all flex items-center justify-center gap-3 text-base group">
+                            <i class="fa-brands fa-whatsapp text-2xl group-hover:scale-110 transition-transform"></i>
+                            <span>AGENDE SEU EXAME (Aberto Agora)</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Lado Direito: Card Rápido de Envio de Requisição & Agendamento -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card text-slate-800 rounded-3xl p-6 sm:p-7 shadow-2xl relative border border-white/40">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <span class="bg-brand-primary/10 text-brand-primary text-xs font-bold uppercase px-3 py-1 rounded-full">Atendimento Direto</span>
+                                <h2 class="text-xl font-extrabold text-brand-navy mt-1">Agende Seu Exame</h2>
+                            </div>
+                            <i class="fa-solid fa-receipt text-2xl text-brand-primary/40"></i>
+                        </div>
+                        
+                        <p class="text-xs text-slate-600 mb-5">
+                            Envie seus dados ou tire uma foto da sua requisição médica para receber os valores e instruções de jejum sem sair de casa.
+                        </p>
+
+                        <form id="hero-quick-form" onsubmit="handleFormSubmit(event)" class="space-y-3.5">
+                            <div>
+                                <label for="nome" class="block text-xs font-bold text-slate-700 uppercase mb-1">Seu Nome Completo</label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fa-solid fa-user text-xs"></i></span>
+                                    <input type="text" id="nome" required placeholder="Ex: Maria da Silva" class="w-full pl-9 pr-3 py-2.5 rounded-xl border border-slate-200 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none text-sm bg-slate-50/50">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="servico-select" class="block text-xs font-bold text-slate-700 uppercase mb-1">O que você precisa hoje?</label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fa-solid fa-vial text-xs"></i></span>
+                                    <select id="servico-select" class="w-full pl-9 pr-3 py-2.5 rounded-xl border border-slate-200 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none text-sm bg-slate-50/50 text-slate-700">
+                                        <option value="Enviar Foto da Requisição Médica">📸 Enviar Foto da Requisição Médica</option>
+                                        <option value="Agendar Coleta Domiciliar">🏠 Agendar Coleta Domiciliar em Casa</option>
+                                        <option value="Instruções e Tempo de Jejum">☕ Instruções e Tempo de Jejum</option>
+                                        <option value="Exames de Sangue e Rotina">🩸 Exames de Sangue / Rotina</option>
+                                        <option value="Coleta Infantil Especializada">🧸 Coleta Infantil Especializada</option>
+                                        <option value="Consulta Médica Especializada">👨‍⚕️ Agendar Consulta Médica</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="observacao" class="block text-xs font-bold text-slate-700 uppercase mb-1">Exames da requisição ou mensagem (Opcional)</label>
+                                <textarea id="observacao" rows="2" placeholder="Ex: Preciso agendar Hemograma, Glicose e Colesterol..." class="w-full p-2.5 rounded-xl border border-slate-200 focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none text-sm bg-slate-50/50 resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-primary hover:bg-brand-navy text-white font-bold py-3.5 rounded-xl transition-all shadow-md flex items-center justify-center gap-2 text-sm uppercase tracking-wider">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Enviar Para Atendente no Whats</span>
+                            </button>
+                        </form>
+
+                        <!-- Botão Alternativo para Envio Direto de Requisição -->
+                        <div class="mt-4 pt-3 border-t border-slate-100 text-center">
+                            <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20enviar%20uma%20foto%20da%20minha%20requisi%C3%A7%C3%A3o%20m%C3%A9dica%20para%20fa%C3%A7a%20seu%20or%C3%A7amento." 
+                               target="_blank" class="text-xs text-brand-primary font-bold hover:underline inline-flex items-center gap-1">
+                                <i class="fa-solid fa-camera"></i> Enviar a foto da requisição no WhatsApp? Clique aqui!
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE O LABORATÓRIO -->
+    <section id="sobre" class="py-16 md:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Imagem REAL do Laboratório Premium sem card de Responsável Técnica -->
+                <div class="lg:col-span-6">
+                    <div class="relative">
+                        <div class="rounded-3xl overflow-hidden shadow-2xl bg-brand-navy relative border-4 border-white">
+                            <img src="premium real.jpg" 
+                                 alt="Fachada do Laboratório Clínico Premium em Barra do Corda - MA" 
+                                 class="w-full h-auto object-cover hover:scale-102 transition-transform duration-500">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conteúdo Institucional Humanizado -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div>
+                        <span class="text-brand-primary font-bold text-xs uppercase tracking-wider bg-brand-light px-3 py-1 rounded-full">Sua Saúde em Barra do Corda</span>
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-navy mt-3">
+                            Estrutura Moderna, Coleta Sem Estresse e Respeito ao Seu Tempo
+                        </h2>
+                    </div>
+
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        No <strong>Laboratório Clínico Premium</strong>, entendemos que fazer exames precisa ser prático e acolhedor. Com 4 unidades estratégicas em Barra do Corda - MA e atendimento domiciliar, cuidamos da sua saúde e de toda a sua família com o máximo de carinho e segurança.
+                    </p>
+
+                    <!-- Lista Resumida de Diferenciais Locais -->
+                    <div class="space-y-3 pt-1">
+                        <!-- Coleta Domiciliar -->
+                        <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-brand-primary/30 shadow-sm">
+                            <i class="fa-solid fa-house-medical text-brand-primary text-lg mt-0.5"></i>
+                            <div>
+                                <h3 class="font-bold text-brand-navy text-sm flex items-center gap-2">
+                                    Coleta Domiciliar
+                                </h3>
+                                <p class="text-xs text-slate-500">Não tem tempo ou não pode ir até a clínica? Nossa equipe vai até sua residência para realizar a coleta de sangue.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-slate-200">
+                            <i class="fa-solid fa-child text-brand-primary text-lg mt-0.5"></i>
+                            <div>
+                                <h3 class="font-bold text-brand-navy text-sm">Coleta Infantil Especializada</h3>
+                                <p class="text-xs text-slate-500">Equipe altamente capacitada para atender crianças com paciência, carinho e técnicas suaves de flebotomia.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-slate-200">
+                            <i class="fa-solid fa-clock-rotate-left text-brand-primary text-lg mt-0.5"></i>
+                            <div>
+                                <h3 class="font-bold text-brand-navy text-sm">Atendimento de Segunda a Sábado</h3>
+                                <p class="text-xs text-slate-500">Coletas a partir das 06:30 da manhã de segunda a sábado.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20Coleta%20Domiciliar%20ou%20tirar%20d%C3%BAvidas." 
+                           target="_blank" 
+                           class="inline-flex items-center gap-2 bg-brand-navy hover:bg-brand-primary text-white font-bold px-6 py-3 rounded-xl transition-colors text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Falar com Nossa Recepção
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COMBATE ÀS OBJEÇÕES DO PACIENTE (POR QUE O PREMIUM) -->
+    <section id="diferenciais" class="py-16 md:py-24 bg-gradient-to-b from-slate-900 via-brand-navy to-brand-dark text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-accent font-bold text-xs uppercase tracking-wider bg-white/10 px-3 py-1 rounded-full">Pensado para Você</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mt-3">
+                    A Resposta para Suas Maiores Dúvidas na Hora do Exame
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base mt-2">
+                    Eliminamos o tempo perdido, a dificuldade de deslocamento e as incertezas para que você cuide da saúde com tranquilidade.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card Objeção 1: Domiciliar / Falta de Tempo -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 p-6 rounded-2xl hover:bg-white/10 transition-all">
+                    <div class="w-12 h-12 bg-brand-accent/20 text-brand-accent rounded-xl flex items-center justify-center text-2xl mb-4">
+                        🏠
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Coleta Domiciliar</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Não pode ir até a clínica ou está sem tempo? Nós vamos até a sua casa realizar a coleta de sangue com todo o conforto e segurança.
+                    </p>
+                </div>
+
+                <!-- Card Objeção 2: Crianças / Coleta Infantil -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 p-6 rounded-2xl hover:bg-white/10 transition-all">
+                    <div class="w-12 h-12 bg-brand-accent/20 text-brand-accent rounded-xl flex items-center justify-center text-2xl mb-4">
+                        🧸
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Coleta Infantil</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Seu filho precisa fazer exames? Nossa equipe é especializada em coleta infantil, com técnica delicada e ambiente preparado.
+                    </p>
+                </div>
+
+                <!-- Card Objeção 3: Jejum / Trabalho / Sábados -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 p-6 rounded-2xl hover:bg-white/10 transition-all">
+                    <div class="w-12 h-12 bg-brand-accent/20 text-brand-accent rounded-xl flex items-center justify-center text-2xl mb-4">
+                        🌅
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Abertura às 06:30</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Abrimos a partir de 6h30 de segunda a sábado para você coletar em jejum e seguir com seu dia.
+                    </p>
+                </div>
+
+                <!-- Card Objeção 4: Requisição / Dúvida do Jejum -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 p-6 rounded-2xl hover:bg-white/10 transition-all">
+                    <div class="w-12 h-12 bg-brand-accent/20 text-brand-accent rounded-xl flex items-center justify-center text-2xl mb-4">
+                        ☕
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Requisição no WhatsApp</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Tem uma requisição médica? Mande uma foto no WhatsApp e informamos o valor e as orientações de jejum em poucos minutos.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE EXAMES E SERVIÇOS -->
+    <section id="servicos" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-primary font-bold text-xs uppercase tracking-wider bg-brand-light px-3 py-1 rounded-full">Nossos Serviços</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-navy mt-3">
+                    Exames Laboratoriais, Coleta Domiciliar e Consulta Médica
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Escolha a opção desejada para tirar dúvidas ou agendar diretamente com a equipe via WhatsApp.
+                </p>
+            </div>
+
+            <!-- Grid de Exames -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card Especial: Coleta Domiciliar -->
+                <div class="bg-gradient-to-br from-brand-light/60 to-white rounded-2xl p-6 border-2 border-brand-primary/40 hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-primary text-white rounded-xl flex items-center justify-center text-xl mb-4 shadow-sm">
+                            <i class="fa-solid fa-house-medical"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy mb-2">Coleta Domiciliar</h3>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+                            Vamos até você! Ideal para pessoas com rotina corrida, idosos, acamados ou quem prefere o conforto do próprio lar.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20Coleta%20Domiciliar%20em%20minha%20casa." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-primary hover:text-brand-navy transition-colors">
+                       <span>AGENDAR COLETA EM CASA</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 1: Hematologia & Rotina -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-primary/50 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-vial"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy mb-2">Exames de Rotina & Sangue</h3>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+                            Hemograma completo, glicose em jejum, colesterol total e frações, triglicerídeos, ureia, creatinina e função hepática.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20exames%20de%20Sangue%20e%20Rotina." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-primary hover:text-brand-navy transition-colors">
+                       <span>AGENDAR EXAME DE ROTINA</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2: Pediátrico -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-primary/50 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-baby"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy mb-2">Coleta Infantil Especializada</h3>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+                            Atendimento com técnicas especializadas para bebês e crianças, garantindo acolhimento e cuidado extremo.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20coleta%20infantil%20especializada." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-primary hover:text-brand-navy transition-colors">
+                       <span>AGENDAR COLETA INFANTIL</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3: Hormônios -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-primary/50 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy mb-2">Hormônios & Tireoide</h3>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+                            Avaliação completa da tireoide (TSH, T4 Livre), perfil hormonal feminino e masculino, dosagem de vitaminas e minerais.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20exames%20de%20Horm%C3%B4nios/Tireoide." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-primary hover:text-brand-navy transition-colors">
+                       <span>CONSULTAR EXAMES HORMONAIS</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 4: Check-ups -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-primary/50 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-notes-medical"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy mb-2">Check-ups Preventivos</h3>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+                            Pacotes completos de exames estruturados para a saúde do Homem, da Mulher, do Idoso e acompanhamento Pré-Natal.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20saber%20valores%20dos%20pacotes%20de%20Check-up." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-primary hover:text-brand-navy transition-colors">
+                       <span>VER KITS DE CHECK-UP</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 5: Consultas -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-primary/50 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-user-doctor"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy mb-2">Consultas Médicas</h3>
+                        <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+                            Atendimento médico com especialistas para consulta, avaliação de exames e acompanhamento preventivo.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20saber%20as%20especialidades%20m%C3%A9dicas%20dispon%C3%ADveis%20e%20agendar." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-primary hover:text-brand-navy transition-colors">
+                       <span>AGENDAR CONSULTA MÉDICA</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Bloco de Apoio ao Envio de Requisição -->
+            <div class="mt-10 bg-gradient-to-r from-brand-navy to-brand-primary text-white rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-md">
+                <div class="space-y-1 text-center sm:text-left">
+                    <h4 class="font-extrabold text-lg sm:text-xl">Tem uma requisição médica em mãos?</h4>
+                    <p class="text-xs sm:text-sm text-slate-200">Tire uma foto legível do papel e envie no WhatsApp. Respondemos com os valores e orientações em poucos minutos.</p>
+                </div>
+                <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20enviar%20uma%20foto%20da%20minha%20requisi%C3%A7%C3%A3o%20para%20fa%C3%A7a%20seu%20or%C3%A7amento." 
+                   target="_blank" 
+                   class="bg-brand-emerald hover:bg-emerald-600 text-white font-extrabold px-6 py-3.5 rounded-xl transition-all text-xs sm:text-sm whitespace-nowrap shadow-lg flex items-center gap-2">
+                   <i class="fa-solid fa-camera"></i> ENVIAR FOTO DA REQUISIÇÃO
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+
+ <!-- ETAPAS DE ATENDIMENTO -->
+    <section class="py-16 md:py-24 bg-gradient-to-b from-slate-900 via-brand-navy to-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-accent font-bold text-xs uppercase tracking-wider bg-white/10 px-3 py-1 rounded-full">Passo a Passo</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">
+                    Seu Atendimento em 4 Passos Simples
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                
+                <!-- Passo 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 text-center relative z-10">
+                    <div class="w-12 h-12 bg-brand-primary text-white font-extrabold text-xl rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+                        1
+                    </div>
+                    <h3 class="font-bold text-brand-navy text-lg mb-2">Agendamento Rápido</h3>
+                    <p class="text-xs text-slate-600">Fale conosco pelo WhatsApp, tire dúvidas sobre jejum e confirme o preparo ideal.</p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 text-center relative z-10">
+                    <div class="w-12 h-12 bg-brand-primary text-white font-extrabold text-xl rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+                        2
+                    </div>
+                    <h3 class="font-bold text-brand-navy text-lg mb-2">Recepção Agilizada</h3>
+                    <p class="text-xs text-slate-600">Chegue à uma de nossas unidades e seja acolhido sem filas extenuantes.</p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 text-center relative z-10">
+                    <div class="w-12 h-12 bg-brand-primary text-white font-extrabold text-xl rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+                        3
+                    </div>
+                    <h3 class="font-bold text-brand-navy text-lg mb-2">Coleta Confortável</h3>
+                    <p class="text-xs text-slate-600">Realize seu procedimento com técnicos atenciosos e qualificados.</p>
+                </div>
+
+                <!-- Passo 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 text-center relative z-10">
+                    <div class="w-12 h-12 bg-brand-emerald text-white font-extrabold text-xl rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+                        4
+                    </div>
+                    <h3 class="font-bold text-brand-navy text-lg mb-2">Laudo na Mão</h3>
+                    <p class="text-xs text-slate-600">Acesse seus exames diretamente pela internet ou retire presencialmente.</p>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20iniciar%20meu%20agendamento." 
+                   target="_blank" 
+                   class="inline-flex items-center gap-2 bg-brand-emerald hover:bg-emerald-600 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition-all text-base">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> AGENDAR MEU ATENDIMENTO AGORA
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS REAIS DE PACIENTES DO GOOGLE MEU NEGÓCIO -->
+    <section id="depoimentos" class="py-16 md:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 bg-amber-50 border border-amber-200 px-3.5 py-1 rounded-full mb-3">
+                    <i class="fa-solid fa-star text-amber-500"></i>
+                    <span class="text-amber-900 font-bold text-xs sm:text-sm">Nota 4,9 no Google em Barra do Corda - MA</span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-navy">
+                    O Que Nossos Pacientes Dizem
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Avaliações reais sobre o atendimento, pontualidade e dedicação do Premium Laboratório.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Avaliação 1 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 relative shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-xs mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "Ambiente muito agradável, higienizado, atendimento perfeito e profissionais altamente capacitados. Sempre faço meus exames lá."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-9 h-9 bg-brand-primary text-white rounded-full flex items-center justify-center font-bold text-xs">
+                            M
+                        </div>
+                        <div>
+                            <span class="block font-bold text-brand-navy text-xs">Maria Socorro G.</span>
+                            <span class="text-[10px] text-slate-500">Paciente em Barra do Corda</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Avaliação 2 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 relative shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-xs mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "Equipe extremamente qualificada! Fui muito bem atendido com agilidade, sem perder tempo e com extremo cuidado na coleta."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-9 h-9 bg-brand-dark text-white rounded-full flex items-center justify-center font-bold text-xs">
+                            C
+                        </div>
+                        <div>
+                            <span class="block font-bold text-brand-navy text-xs">Carlos Eduardo M.</span>
+                            <span class="text-[10px] text-slate-500">Paciente em Barra do Corda</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Avaliação 3 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-200 relative shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 text-xs mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "Excelente laboratório em Barra do Corda. Climatizado, recepcionistas educadas, pontualidade na entrega e laudo em PDF facílimo de abrir no celular."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-9 h-9 bg-brand-navy text-white rounded-full flex items-center justify-center font-bold text-xs">
+                            A
+                        </div>
+                        <div>
+                            <span class="block font-bold text-brand-navy text-xs">Ana Paula R.</span>
+                            <span class="text-[10px] text-slate-500">Paciente em Barra do Corda</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ - PERGUNTAS FREQUENTES INTERATIVAS -->
+    <section id="faq" class="py-16 md:py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-12">
+                <span class="text-brand-primary font-bold text-xs uppercase tracking-wider bg-brand-light px-3 py-1 rounded-full">Tire Suas Dúvidas</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-3">Perguntas Frequentes</h2>
+            </div>
+
+            <div class="space-y-3.5">
+                
+                <!-- FAQ Item 1 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                    <button class="faq-toggle w-full p-5 text-left flex justify-between items-center font-bold text-brand-navy text-sm sm:text-base focus:outline-none">
+                        <span>Preciso agendar previamente para fazer exames de sangue?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-primary text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-3">
+                        Não é obrigatório para atendimento presencial, mas recomendamos que você envie a foto da sua requisição no WhatsApp antes. Para a <strong>Coleta Domiciliar</strong> (em casa), o agendamento prévio via WhatsApp é necessário.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                    <button class="faq-toggle w-full p-5 text-left flex justify-between items-center font-bold text-brand-navy text-sm sm:text-base focus:outline-none">
+                        <span>Como funciona a Coleta Domiciliar?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-primary text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-3">
+                        Para quem não pode ir até o laboratório ou está sem tempo, nossa equipe de coleta agenda um horário e vai até sua residência em Barra do Corda com todo o material esterilizado e seguro para colher seu sangue.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                    <button class="faq-toggle w-full p-5 text-left flex justify-between items-center font-bold text-brand-navy text-sm sm:text-base focus:outline-none">
+                        <span>Qual é o horário de abertura do laboratório?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-primary text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-3">
+                        Funcionamos de segunda a sábado a partir das 06:30 da manhã. Aos sábados, nosso atendimento vai das 06:30 até às 11:30.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                    <button class="faq-toggle w-full p-5 text-left flex justify-between items-center font-bold text-brand-navy text-sm sm:text-base focus:outline-none">
+                        <span>Como faço para receber meus resultados online?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-primary text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-3">
+                        Assim que seu laudo estiver liberado, enviamos o arquivo em PDF seguro via WhatsApp ou disponibilizamos login e senha no nosso portal web.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                    <button class="faq-toggle w-full p-5 text-left flex justify-between items-center font-bold text-brand-navy text-sm sm:text-base focus:outline-none">
+                        <span>Como funciona a coleta para crianças?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-primary text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-slate-600 text-xs sm:text-sm leading-relaxed border-t border-slate-200/60 pt-3">
+                        Temos a <strong>Coleta Infantil Especializada</strong>. Nossa equipe utiliza técnicas suaves, conversa com a criança e atende com extrema paciência para tornar o momento rápido e seguro.
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- UNIDADES DE ATENDIMENTO EM BARRA DO CORDA - MA -->
+    <section id="unidades" class="py-16 md:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-primary font-bold text-xs uppercase tracking-wider bg-brand-light px-3 py-1 rounded-full">Proximidade de Você</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-navy mt-3">
+                    Nossas Unidades de Atendimento em Barra do Corda - MA
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Encontre a unidade do Premium Laboratório mais próxima do seu bairro para atendimento presencial.
+                </p>
+            </div>
+
+            <!-- Grid com as 4 Unidades -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Unidade 1: CENTRAL (INCRA) -->
+                <div class="bg-white rounded-2xl p-6 border-2 border-brand-primary/30 shadow-md relative overflow-hidden flex flex-col justify-between">
+                    <span class="absolute top-4 right-4 bg-brand-navy text-white text-[10px] uppercase font-extrabold px-2.5 py-1 rounded-md">Unidade Central</span>
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-extrabold text-brand-navy text-base">Unidade INCRA</h3>
+                                <p class="text-xs text-slate-500">Bairro INCRA</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-700 font-medium mb-2">
+                            <i class="fa-solid fa-location-dot text-brand-primary mr-1"></i> Av. Manoel Mariano de Sousa, 373, Barra do Corda - MA, 65950-000
+                        </p>
+                        <p class="text-xs text-slate-500 mb-4">
+                            <i class="fa-regular fa-clock text-slate-400 mr-1"></i> Seg a Sáb: a partir das 06:30
+                        </p>
+                    </div>
+                    <a href="https://maps.google.com/?q=Av+Manoel+Mariano+de+Sousa,+373,+Barra+do+Corda+-+MA" 
+                       target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center gap-2 text-xs font-bold text-brand-primary hover:text-brand-navy">
+                        <i class="fa-solid fa-route"></i> Ver Rota no Google Maps
+                    </a>
+                </div>
+
+                <!-- Unidade 2: TRESIDELA -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-extrabold text-brand-navy text-base">Unidade TRESIDELA</h3>
+                                <p class="text-xs text-slate-500">Próximo ao Mercado Municipal</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-700 font-medium mb-2">
+                            <i class="fa-solid fa-location-dot text-brand-primary mr-1"></i> Rua Rio Tapajós, Prox. ao Mercado Municipal, Barra do Corda - MA, 65950-000
+                        </p>
+                        <p class="text-xs text-slate-500 mb-4">
+                            <i class="fa-regular fa-clock text-slate-400 mr-1"></i> Seg a Sáb: a partir das 06:30
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20na%20Unidade%20Tresidela." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-2 text-xs font-bold text-brand-primary hover:text-brand-navy">
+                        <i class="fa-brands fa-whatsapp"></i> Falar com a Unidade Tresidela
+                    </a>
+                </div>
+
+                <!-- Unidade 3: ALTAMIRA -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-hospital-user"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-extrabold text-brand-navy text-base">Unidade ALTAMIRA</h3>
+                                <p class="text-xs text-slate-500">Na Multiclínica RioBarra</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-700 font-medium mb-2">
+                            <i class="fa-solid fa-location-dot text-brand-primary mr-1"></i> Av. Pedro Neiva de Santana, SN, Multiclínica RioBarra, Barra do Corda - MA, 65950-000
+                        </p>
+                        <p class="text-xs text-slate-500 mb-4">
+                            <i class="fa-regular fa-clock text-slate-400 mr-1"></i> Seg a Sáb: a partir das 06:30
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20na%20Unidade%20Altamira." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-2 text-xs font-bold text-brand-primary hover:text-brand-navy">
+                        <i class="fa-brands fa-whatsapp"></i> Falar com a Unidade Altamira
+                    </a>
+                </div>
+
+                <!-- Unidade 4: COHAB -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 bg-brand-light text-brand-primary rounded-xl flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-map-pin"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-extrabold text-brand-navy text-base">Unidade COHAB</h3>
+                                <p class="text-xs text-slate-500">Próximo ao Posto Cohab</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-700 font-medium mb-2">
+                            <i class="fa-solid fa-location-dot text-brand-primary mr-1"></i> R. José Delfino Menezes, prox. ao posto Cohab, Barra do Corda - MA, 65950-000
+                        </p>
+                        <p class="text-xs text-slate-500 mb-4">
+                            <i class="fa-regular fa-clock text-slate-400 mr-1"></i> Seg a Sáb: a partir das 06:30
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20na%20Unidade%20Cohab." 
+                       target="_blank" 
+                       class="inline-flex items-center gap-2 text-xs font-bold text-brand-primary hover:text-brand-navy">
+                        <i class="fa-brands fa-whatsapp"></i> Falar com a Unidade Cohab
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Banner Informativo das 4 Unidades + Coleta Domiciliar -->
+            <div class="mt-8 bg-brand-light/70 p-4 rounded-2xl border border-brand-primary/20 text-center text-xs text-slate-700">
+                💡 <strong>Precisa de atendimento em casa?</strong> Lembramos que além das nossas 4 unidades físicas, realizamos <strong>Coleta Domiciliar</strong> em toda a cidade de Barra do Corda.
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BANNER FINAL CTA DE CONVERSÃO -->
+    <section class="bg-gradient-to-r from-brand-navy via-brand-dark to-brand-primary text-white py-14">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-5">
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight">
+                Cuide da sua saúde com quem é referência em Barra do Corda
+            </h2>
+            <p class="text-slate-200 text-sm sm:text-base max-w-2xl mx-auto">
+                Tire suas dúvidas sobre exames, envie sua requisição para orçamento ou agende sua coleta presencial ou domiciliar com total conveniência.
+            </p>
+            <div class="pt-2">
+                <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20meu%20atendimento%20no%20Premium%20Laborat%C3%B3rio." 
+                   target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-3 bg-brand-emerald hover:bg-emerald-600 text-white font-extrabold px-8 py-4 rounded-2xl shadow-xl hover:shadow-2xl transition-all text-base sm:text-lg pulse-subtle">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>FALAR NO WHATSAPP AGORA</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ (FOOTER) -->
+    <footer class="bg-brand-navy text-slate-400 py-10 border-t border-slate-800 text-xs sm:text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                
+
+
+                <!-- Coluna 1: Logo Atualizada Maior -->
+                <div class="space-y-3">
+                    <img src="logo premium 3.png" alt="Laboratório Clínico Premium" class="h-16 w-auto object-contain bg-white/95 p-1.5 rounded-xl mt-5 mr-5">
+                    </div>
+
+                <!-- Coluna 2: Links -->
+                <div>
+                    <h3 class="text-white font-bold text-xs uppercase tracking-wider mb-3">Links Rápidos</h3>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#sobre" class="hover:text-white transition-colors">Sobre o Laboratório</a></li>
+                        <li><a href="#diferenciais" class="hover:text-white transition-colors">Diferenciais</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Exames & Serviços</a></li>
+                        <li><a href="#unidades" class="hover:text-white transition-colors">Nossas Unidades</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">Dúvidas</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Contatos -->
+                <div>
+                    <h3 class="text-white font-bold text-xs uppercase tracking-wider mb-3">Atendimento</h3>
+                    <ul class="space-y-2 text-xs">
+                        <li>WhatsApp: (99) 98408-7704</li>
+                        <li>Instagram: @premium_labanalises</li>
+                        <li>Segunda a Sábado a partir das 06:30</li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 4: Segurança -->
+                <div>
+                    <h3 class="text-white font-bold text-xs uppercase tracking-wider mb-3">Confiança Diagnóstica</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Compromisso rigoroso com a precisão dos resultados, excelência no atendimento e praticidade com coleta domiciliar.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-3">
+                <p>&copy; 2026 Laboratório Clínico Premium. Todos os direitos reservados.</p>
+                <p>Barra do Corda - Maranhão</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BARRA FIXA INFERIOR PARA DISPOSITIVOS MÓVEIS (STICKY MOBILE FOOTER) -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-slate-200 p-2.5 shadow-2xl flex items-center justify-between gap-2">
+        <div class="flex flex-col pl-2">
+            <span class="text-[10px] text-slate-500 font-bold uppercase tracking-wide">Atendimento Rápido</span>
+            <span class="text-xs font-extrabold text-brand-navy flex items-center gap-1">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 pulse-dot"></span> Online no Whats
+            </span>
+        </div>
+        <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20exame." 
+           target="_blank" rel="noopener noreferrer" 
+           class="bg-brand-emerald hover:bg-emerald-600 text-white font-extrabold px-5 py-2.5 rounded-xl text-xs flex items-center gap-2 shadow-md">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Chamar no WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP (DESKTOP) -->
+    <a href="https://wa.me/5599984087704?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20exames." 
+       target="_blank" rel="noopener noreferrer" 
+       class="hidden md:flex fixed bottom-6 right-6 z-50 bg-brand-emerald text-white w-14 h-14 rounded-full items-center justify-center shadow-2xl hover:scale-110 transition-all duration-300 pulse-subtle"
+       aria-label="Falar no WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- SCRIPTS INTERATIVOS -->
+    <script>
+        // Toggle do Menu Mobile
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        }
+
+        // Accordion Interativo do FAQ
+        const faqToggles = document.querySelectorAll('.faq-toggle');
+        faqToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const content = toggle.nextElementSibling;
+                const icon = toggle.querySelector('i');
+
+                // Alternar visualização
+                content.classList.toggle('hidden');
+                
+                // Rotacionar ícone
+                if (content.classList.contains('hidden')) {
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        // Formulário do Hero redirecionando de forma inteligente para o WhatsApp
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const nome = document.getElementById('nome').value;
+            const servico = document.getElementById('servico-select').value;
+            const obs = document.getElementById('observacao').value;
+
+            let mensagem = `Ol%C3%A1!%20Meu%20nome%20%C3%A9%20*${encodeURIComponent(nome)}*.%0A`;
+            mensagem += `Assunto:%20*${encodeURIComponent(servico)}*.%0A`;
+            if (obs) {
+                mensagem += `Detalhes:%20${encodeURIComponent(obs)}`;
+            }
+
+            const whatsappUrl = `https://wa.me/5599984087704?text=${mensagem}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
